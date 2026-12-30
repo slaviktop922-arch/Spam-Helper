@@ -1,0 +1,1 @@
+Spam Booster helps keep Geometry Dash wave inputs at a controlled pace. Set a maximum CPS, enable the limiter when needed, and monitor the live accepted input rate from the in-level HUD.
