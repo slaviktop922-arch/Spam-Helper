@@ -1,6 +1,6 @@
 # Spam Booster
 
-Spam Booster is a Geode mod for Geometry Dash 2.2081.
+Spam Booster is a Geode mod for Geometry Dash 2.2091.
 
 ## What it does
 
@@ -13,7 +13,7 @@ The limiter is **off by default**. Enable it in Geode's mod settings when you wa
 
 ## Build
 
-The GitHub Actions workflow builds Windows and Android 64-bit packages. It uses Geode SDK v5.11.2 and targets Geometry Dash 2.2081.
+The GitHub Actions workflow builds Windows and Android 64-bit packages. It uses Geode SDK v6.1.0 and targets Geometry Dash 2.2081.
 
 For a local build, install the matching Geode SDK and run:
 
