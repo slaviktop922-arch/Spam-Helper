@@ -5,6 +5,7 @@
 #include <algorithm>
 #include <chrono>
 #include <cstdio>
+#include <cstdint>
 #include <deque>
 
 using namespace geode::prelude;
@@ -19,6 +20,10 @@ namespace spam_booster {
                now - s_acceptedInputs.front() > std::chrono::seconds(1)) {
             s_acceptedInputs.pop_front();
         }
+    }
+
+    void resetInputs() {
+        s_acceptedInputs.clear();
     }
 
     void recordAcceptedInput() {
@@ -100,6 +105,8 @@ class $modify(SpamBoosterPlayLayer, PlayLayer) {
         if (!PlayLayer::init(level, useReplay, dontCreateObjects)) {
             return false;
         }
+
+        spam_booster::resetInputs();
 
         if (!Mod::get()->getSettingValue<bool>("show-hud")) {
             return true;
